@@ -55,7 +55,9 @@ export default function Register() {
     } catch (error) {
       console.error("Registration error", error);
       if (!error?.response) {
-        setApiError("Cannot reach backend at http://localhost:5000. Please start backend.");
+        setApiError(
+          "Cannot reach backend at https://referral-sysytem.onrender.com. Please check the backend service."
+        );
       } else {
         setApiError(
           error?.response?.data?.message ||
