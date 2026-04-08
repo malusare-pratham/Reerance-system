@@ -55,9 +55,8 @@ export default function Register() {
     } catch (error) {
       console.error("Registration error", error);
       if (!error?.response) {
-        setApiError(
-          "Cannot reach backend at https://referral-sysytem.onrender.com. Please check the backend service."
-        );
+        const apiBase = API?.defaults?.baseURL || "the configured API URL";
+        setApiError(`Cannot reach backend at ${apiBase}. Please check the backend service.`);
       } else {
         setApiError(
           error?.response?.data?.message ||

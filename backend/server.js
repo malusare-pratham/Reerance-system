@@ -20,6 +20,12 @@ connectDB();
 
 const app = express();
 app.use(express.json());
+const allowedOrigins = (process.env.ALLOWED_ORIGINS || "")
+  .split(",")
+  .map((o) => o.trim())
+  .filter(Boolean);
+const allowVercelWildcard = allowedOrigins.includes("*.vercel.app");
+
 app.use(
   cors({
     origin: (origin, callback) => {
@@ -28,6 +34,12 @@ app.use(
         origin.startsWith("http://localhost:") ||
         origin.startsWith("http://127.0.0.1:");
       if (isLocalhost) {
+        return callback(null, true);
+      }
+      if (allowedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+      if (allowVercelWildcard && origin.endsWith(".vercel.app")) {
         return callback(null, true);
       }
       return callback(new Error("Not allowed by CORS"));
