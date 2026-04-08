@@ -1,0 +1,198 @@
+.login-wrapper {
+  background-color: #f4f7fa;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto', sans-serif;
+  position: relative;
+  z-index: 1;
+}
+
+.login-card {
+  display: flex;
+  background: white;
+  width: 420px;
+  max-width: 92vw;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+/* Left Side Styling */
+.info-section {
+  flex: 1;
+  padding: 40px;
+  border-right: 1px solid #eee;
+  background-color: #ffffff;
+}
+
+.info-section h3 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  color: #121224;
+}
+
+.info-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-section ul li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* Checkmark effect */
+.info-section ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #457eff;
+  font-weight: bold;
+}
+
+.register-btn {
+  background: white;
+  border: 1px solid #457eff;
+  color: #457eff;
+  padding: 10px 25px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Right Side Styling */
+.form-section {
+  flex: 1;
+  padding: 40px;
+}
+
+.form-section h2 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: #121224;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d3d8e2;
+  border-radius: 4px;
+  background: #f7f9fc;
+  box-sizing: border-box;
+}
+
+.password-input {
+  position: relative;
+}
+
+.show-pwd {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  color: #457eff;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #457eff;
+  text-decoration: none;
+  margin-top: 5px;
+}
+
+.login-btn {
+  width: 100%;
+  background: #457eff;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  pointer-events: auto;
+}
+
+.login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-error {
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  background: #fff1f1;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.otp-login {
+  text-align: center;
+  color: #457eff;
+  font-size: 14px;
+  margin-top: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+
+
+.divider {
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  line-height: 0.1em;
+  margin: 30px 0;
+}
+
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+  color: #999;
+  font-size: 14px;
+}
+
+.google-btn {
+  width: 100%;
+  background: white;
+  border: 1px solid #d3d8e2;
+  padding: 12px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #555;
+}
+
+.google-btn img {
+  width: 20px;
+  margin-right: 10px;
+}

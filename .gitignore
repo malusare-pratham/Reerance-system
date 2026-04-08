@@ -1,0 +1,32 @@
+# node modules (heavy, useless to push)
+node_modules/
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# environment variables (sensitive)
+.env
+
+# build folders
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# temp files
+*.tmp
+*.temp
+
+# coverage
+coverage/
+
+# lock files (optional - team use kart asel tar thev)
+package-lock.json

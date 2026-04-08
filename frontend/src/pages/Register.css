@@ -1,0 +1,253 @@
+.register-page-wrapper {
+  background-color: #f8faff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.register-card {
+  background: white;
+  width: 640px;
+  max-width: 92vw;
+  display: flex;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 18px;
+  justify-content: center;
+}
+
+.register-left {
+  flex: 1;
+  padding-right: 12px;
+}
+
+.register-header h1 {
+  font-size: 20px;
+  color: #121224;
+  margin-bottom: 6px;
+}
+
+.register-header p {
+  color: #8292b4;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.form-group { margin-bottom: 14px; }
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.form-group label span {
+  color: #ff4d4d;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #e0e6f1;
+  border-radius: 40px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.role-select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #e0e6f1;
+  border-radius: 40px;
+  font-size: 13px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.form-group small {
+  display: block;
+  color: #8292b4;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.input-error {
+  border-color: #ff4d4d !important;
+  background: #fff6f6;
+}
+
+.error-text {
+  color: #ff4d4d;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+/* Mobile Input Styling */
+.mobile-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e0e6f1;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.country-code {
+  padding: 0 12px;
+  font-weight: bold;
+  border-right: 1px solid #e0e6f1;
+  color: #333;
+}
+
+.mobile-input input {
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+/* Work Status Cards */
+.work-status-container {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.status-card {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border: 1px solid #e0e6f1;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.status-card.active {
+  border-color: #457eff;
+  background-color: #f0f7ff;
+}
+
+.status-info h4 {
+  margin: 0;
+  font-size: 13px;
+}
+
+.status-info p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  color: #8292b4;
+}
+
+.status-icon {
+  font-size: 20px;
+}
+
+/* Checkbox and Bottom Text */
+.whatsapp-update {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 13px;
+  color: #444;
+}
+
+.whatsapp-update span {
+  font-weight: bold;
+  color: #25d366;
+}
+
+.terms-text {
+  font-size: 11px;
+  color: #8292b4;
+  margin-bottom: 14px;
+}
+
+.terms-text a {
+  color: #457eff;
+  text-decoration: none;
+}
+
+.register-now-btn {
+  background-color: #c0d3ff; /* Disabled look in image */
+  color: white;
+  border: none;
+  padding: 10px 32px;
+  border-radius: 40px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.register-now-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.api-error {
+  color: #ff4d4d;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* Right Side Styling (Google Login) */
+.register-right {
+  flex: 1;
+  display: flex;
+  position: relative;
+}
+
+.vertical-divider {
+  width: 1px;
+  background-color: #eee;
+  height: 100%;
+  position: relative;
+  margin: 0 30px;
+}
+
+.vertical-divider span {
+  position: absolute;
+  top: 100px;
+  left: -10px;
+  background: white;
+  padding: 5px;
+  color: #8292b4;
+  font-size: 13px;
+}
+
+.google-login-section {
+  padding-top: 60px;
+  text-align: center;
+  width: 100%;
+}
+
+.google-login-section p {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.google-btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background: white;
+  border: 1px solid #457eff;
+  color: #457eff;
+  padding: 8px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.google-btn-outline img {
+  width: 18px;
+}

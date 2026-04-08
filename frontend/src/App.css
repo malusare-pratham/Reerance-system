@@ -1,0 +1,27 @@
+.app {
+  min-height: 100vh;
+}
+
+/* common button style */
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* headings */
+h2 {
+  text-align: center;
+}
+
+/* links (future use) */
+a {
+  text-decoration: none;
+  color: #007bff;
+}

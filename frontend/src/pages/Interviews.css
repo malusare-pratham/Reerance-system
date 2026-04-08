@@ -1,0 +1,16 @@
+.interviews-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.interviews-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-3);
+}
+
+.access-note {
+  color: var(--text-secondary);
+  font-weight: 500;
+}

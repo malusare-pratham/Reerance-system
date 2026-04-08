@@ -1,0 +1,23 @@
+.homepage-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc; /* Naukri light gray background */
+}
+
+.content-area {
+  flex: 1; /* Navbar ani Footer chya madhe urleli sarv jaga ha gheil */
+  width: 100%;
+}
+
+/* Smooth Scrolling sathi */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile Responsive adjustment */
+@media (max-width: 768px) {
+  .content-area {
+    padding: 0 10px;
+  }
+}

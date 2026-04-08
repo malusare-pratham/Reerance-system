@@ -1,0 +1,5 @@
+.route-loading {
+  padding: 40px;
+  text-align: center;
+  color: var(--text-secondary);
+}
